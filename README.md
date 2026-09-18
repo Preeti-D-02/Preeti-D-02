@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi! I’m a final-year BCA student passionate about Python, Software Development, and AI. <br>I also have strong skills in Java and front-end development.  <br>I build backend systems, solve problems using Data Structures & Algorithms, <br>and am currently exploring AI/ML projects.<br><br>On my GitHub, you’ll find projects like a Smart Event Hub—a platform that <br>helps organize events and workshops efficiently while managing certificates seamlessly.<br><br>Always learning, always coding. 🚀<br>
+Hi! I’m a first-year MCA student passionate about Python, Software Development, and AI. <br>I also have strong skills in Java and front-end development.  <br>I build backend systems, solve problems using Data Structures & Algorithms, <br>and am currently exploring AI/ML projects.<br><br>On my GitHub, you’ll find projects like a Smart Event Hub—a platform that <br>helps organize events and workshops efficiently while managing certificates seamlessly.<br><br>Always learning, always coding. 🚀<br>
 
 
 ## 🌐 Socials:
