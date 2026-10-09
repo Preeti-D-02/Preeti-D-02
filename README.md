@@ -1,5 +1,14 @@
 # 💫 About Me:
-Hi! I’m a first-year MCA student passionate about Python, Software Development, and AI. <br>I also have strong skills in Java and front-end development.  <br>I build backend systems, solve problems using Data Structures & Algorithms, <br>and am currently exploring AI/ML projects.<br><br>On my GitHub, you’ll find projects like a Smart Event Hub—a platform that <br>helps organize events and workshops efficiently while managing certificates seamlessly.<br><br>Always learning, always coding. 🚀<br>
+Hi! I’m a first-year MCA student passionate about **Data Analysis, Python, and Problem-Solving.** 📊
+
+I’m currently exploring **NumPy, Pandas, Matplotlib, and Data Visualization** to analyze datasets, discover patterns, and turn raw data into meaningful insights.
+
+Alongside data analysis, I’m strengthening my **Data Structures & Algorithms (DSA)** skills to improve my logical thinking and problem-solving abilities.
+
+On my GitHub, you’ll find my data analysis projects, DSA practice, and hands-on experiments as I continue learning and growing.
+
+Always learning, always analyzing, always solving.🚀
+🚀<br>
 
 
 ## 🌐 Socials:
